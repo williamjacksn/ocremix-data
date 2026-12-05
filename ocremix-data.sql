@@ -7734,6 +7734,7 @@ INSERT INTO "remix" VALUES(5091,'Heroes Fall','Cave Story','2026-11-22T04:25:14.
 INSERT INTO "remix" VALUES(5092,'Dream of Imil','Golden Sun','2026-11-22T04:25:14.752591+00:00','https://www.youtube.com/watch?v=ICD5HYk2ek4',433,'https://ocrmirror.org/files/music/remixes/Golden_Sun_Dream_of_Imil_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Golden_Sun_Dream_of_Imil_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Golden_Sun_Dream_of_Imil_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Golden_Sun_Dream_of_Imil_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5093,'A Journey''s Promise','Lufia II: Rise of the Sinistrals','2026-11-28T05:44:56.905627+00:00','https://www.youtube.com/watch?v=MuV2T8l8w8I',157,'https://ocrmirror.org/files/music/remixes/Lufia_2_A_Journey''s_Promise_OC_ReMix.mp3',1,'https://iterations.org/files/music/remixes/Lufia_2_A_Journey''s_Promise_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Lufia_2_A_Journey''s_Promise_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Lufia_2_A_Journey''s_Promise_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5094,'Breath of the Reaper','Hades','2026-11-28T05:44:57.331058+00:00','https://www.youtube.com/watch?v=VaNHKjiYoEU',95934,'https://ocrmirror.org/files/music/remixes/Hades_Breath_of_the_Reaper_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Hades_Breath_of_the_Reaper_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Hades_Breath_of_the_Reaper_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Hades_Breath_of_the_Reaper_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5095,'Close Encounters of the Royal Kind','The Legend of Zelda: Ocarina of Time','2026-12-05T05:29:56.689297+00:00','https://www.youtube.com/watch?v=uEsNTGxkrrY',67,'https://ocrmirror.org/files/music/remixes/Legend_of_Zelda_Ocarina_of_Time_Close_Encounters_of_the_Royal_Kind_OC_ReMix.mp3',1,'https://iterations.org/files/music/remixes/Legend_of_Zelda_Ocarina_of_Time_Close_Encounters_of_the_Royal_Kind_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Legend_of_Zelda_Ocarina_of_Time_Close_Encounters_of_the_Royal_Kind_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Legend_of_Zelda_Ocarina_of_Time_Close_Encounters_of_the_Royal_Kind_OC_ReMix.mp3');
 CREATE TABLE remix_artist (
     remix_id integer not null,
     artist_id integer not null,
@@ -14550,6 +14551,7 @@ INSERT INTO "remix_artist" VALUES(5092,16615,1);
 INSERT INTO "remix_artist" VALUES(5092,18382,1);
 INSERT INTO "remix_artist" VALUES(5093,5473,1);
 INSERT INTO "remix_artist" VALUES(5094,4695,1);
+INSERT INTO "remix_artist" VALUES(5095,5748,1);
 CREATE TABLE remix_tag (
     remix_id integer not null,
     tag_id text not null,
@@ -47815,6 +47817,8 @@ INSERT INTO "remix_tag" VALUES(5093,'vocals-male',1);
 INSERT INTO "remix_tag" VALUES(5093,'lang-english',1);
 INSERT INTO "remix_tag" VALUES(5093,'timesig-4-4',1);
 INSERT INTO "remix_tag" VALUES(5094,'timesig-4-4',1);
+INSERT INTO "remix_tag" VALUES(5095,'vocals-voice-acting',1);
+INSERT INTO "remix_tag" VALUES(5095,'timesig-4-4',1);
 CREATE TABLE tag (
     id text primary key,
     path text not null,
