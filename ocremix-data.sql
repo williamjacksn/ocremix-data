@@ -1647,6 +1647,7 @@ INSERT INTO "artist" VALUES(19051,'Riley Zielinski','https://ocremix.org/artist/
 INSERT INTO "artist" VALUES(19056,'Eltwish','https://ocremix.org/artist/19056/eltwish');
 INSERT INTO "artist" VALUES(19072,'Katy Scary','https://ocremix.org/artist/19072/katy-scary');
 INSERT INTO "artist" VALUES(19084,'NarnianWarrior','https://ocremix.org/artist/19084/narnianwarrior');
+INSERT INTO "artist" VALUES(19091,'Juxtra','https://ocremix.org/artist/19091/juxtra');
 INSERT INTO "artist" VALUES(19094,'Cameron Seitzman','https://ocremix.org/artist/19094/cameron-seitzman');
 INSERT INTO "artist" VALUES(19095,'PerksJFP','https://ocremix.org/artist/19095/perksjfp');
 INSERT INTO "artist" VALUES(19097,'Rom Tom','https://ocremix.org/artist/19097/rom-tom');
@@ -2593,6 +2594,7 @@ INSERT INTO "game" VALUES(25325,'Quake II','https://ocremix.org/game/25325/quake
 INSERT INTO "game" VALUES(25537,'RollerCoaster Tycoon','https://ocremix.org/game/25537/rollercoaster-tycoon-win');
 INSERT INTO "game" VALUES(25584,'RuneScape','https://ocremix.org/game/25584/runescape-win');
 INSERT INTO "game" VALUES(27107,'Ys: The Oath in Felghana','https://ocremix.org/game/27107/ys-the-oath-in-felghana-win');
+INSERT INTO "game" VALUES(27789,'Carrier Air Wing','https://ocremix.org/game/27789/carrier-air-wing-arc');
 INSERT INTO "game" VALUES(28094,'Dance Dance Revolution Extreme','https://ocremix.org/game/28094/dance-dance-revolution-extreme-arc');
 INSERT INTO "game" VALUES(28135,'Darkstalkers: The Night Warriors','https://ocremix.org/game/28135/darkstalkers-the-night-warriors-arc');
 INSERT INTO "game" VALUES(28149,'Daytona USA','https://ocremix.org/game/28149/daytona-usa-arc');
@@ -2636,6 +2638,7 @@ INSERT INTO "game" VALUES(45416,'Super Paper Mario','https://ocremix.org/game/45
 INSERT INTO "game" VALUES(45424,'Wii Sports','https://ocremix.org/game/45424/wii-sports-wii');
 INSERT INTO "game" VALUES(45434,'Resident Evil: The Umbrella Chronicles','https://ocremix.org/game/45434/resident-evil-the-umbrella-chronicles-wii');
 INSERT INTO "game" VALUES(45659,'Mario Kart Wii','https://ocremix.org/game/45659/mario-kart-wii-wii');
+INSERT INTO "game" VALUES(46903,'Greatest Driver','https://ocremix.org/game/46903/greatest-driver-msx');
 INSERT INTO "game" VALUES(47072,'Shin Megami Tensei: Persona 4','https://ocremix.org/game/47072/shin-megami-tensei-persona-4-ps2');
 INSERT INTO "game" VALUES(47232,'Kyatto Ninden Teyandee','https://ocremix.org/game/47232/kyatto-ninden-teyandee-nes');
 INSERT INTO "game" VALUES(47578,'Aah! Harimanada','https://ocremix.org/game/47578/aah-harimanada-gen');
@@ -2825,6 +2828,7 @@ INSERT INTO "game" VALUES(95938,'Dungeon of the Endless','https://ocremix.org/ga
 INSERT INTO "game" VALUES(95939,'Inkbound','https://ocremix.org/game/95939/inkbound-win');
 INSERT INTO "game" VALUES(95940,'Monster Train','https://ocremix.org/game/95940/monster-train-win');
 INSERT INTO "game" VALUES(95941,'Nowhere Prophet','https://ocremix.org/game/95941/nowhere-prophet-win');
+INSERT INTO "game" VALUES(95942,'Metroid Prime 4: Beyond','https://ocremix.org/game/95942/metroid-prime-4-beyond-swch2');
 INSERT INTO "game" VALUES(95947,'Mario Kart World','https://ocremix.org/game/95947/mario-kart-world-swch2');
 CREATE TABLE remix (
     id integer primary key,
@@ -7735,6 +7739,9 @@ INSERT INTO "remix" VALUES(5092,'Dream of Imil','Golden Sun','2026-11-22T04:25:1
 INSERT INTO "remix" VALUES(5093,'A Journey''s Promise','Lufia II: Rise of the Sinistrals','2026-11-28T05:44:56.905627+00:00','https://www.youtube.com/watch?v=MuV2T8l8w8I',157,'https://ocrmirror.org/files/music/remixes/Lufia_2_A_Journey''s_Promise_OC_ReMix.mp3',1,'https://iterations.org/files/music/remixes/Lufia_2_A_Journey''s_Promise_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Lufia_2_A_Journey''s_Promise_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Lufia_2_A_Journey''s_Promise_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5094,'Breath of the Reaper','Hades','2026-11-28T05:44:57.331058+00:00','https://www.youtube.com/watch?v=VaNHKjiYoEU',95934,'https://ocrmirror.org/files/music/remixes/Hades_Breath_of_the_Reaper_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Hades_Breath_of_the_Reaper_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Hades_Breath_of_the_Reaper_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Hades_Breath_of_the_Reaper_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5095,'Close Encounters of the Royal Kind','The Legend of Zelda: Ocarina of Time','2026-12-05T05:29:56.689297+00:00','https://www.youtube.com/watch?v=uEsNTGxkrrY',67,'https://ocrmirror.org/files/music/remixes/Legend_of_Zelda_Ocarina_of_Time_Close_Encounters_of_the_Royal_Kind_OC_ReMix.mp3',1,'https://iterations.org/files/music/remixes/Legend_of_Zelda_Ocarina_of_Time_Close_Encounters_of_the_Royal_Kind_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Legend_of_Zelda_Ocarina_of_Time_Close_Encounters_of_the_Royal_Kind_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Legend_of_Zelda_Ocarina_of_Time_Close_Encounters_of_the_Royal_Kind_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5096,'Right on the Edge','Greatest Driver','2026-12-12T13:11:09.404007+00:00','https://www.youtube.com/watch?v=NjD3fxIycWM',46903,'https://ocrmirror.org/files/music/remixes/Greatest_Driver_Right_on_the_Edge_OC_ReMix.mp3',1,'https://iterations.org/files/music/remixes/Greatest_Driver_Right_on_the_Edge_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Greatest_Driver_Right_on_the_Edge_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Greatest_Driver_Right_on_the_Edge_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5097,'Innerbloom','Metroid Prime 4: Beyond','2026-12-12T13:11:09.910548+00:00','https://www.youtube.com/watch?v=U9djV6d2v8c',95942,'https://ocrmirror.org/files/music/remixes/Metroid_Prime_4_Innerbloom_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Metroid_Prime_4_Innerbloom_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Metroid_Prime_4_Innerbloom_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Metroid_Prime_4_Innerbloom_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5098,'Air Wings of Liberty','Carrier Air Wing','2026-12-12T13:11:10.381185+00:00','https://www.youtube.com/watch?v=EbqF4crvc70',27789,'https://ocrmirror.org/files/music/remixes/Carrier_Air_Wing_Air_Wings_of_Liberty_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Carrier_Air_Wing_Air_Wings_of_Liberty_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Carrier_Air_Wing_Air_Wings_of_Liberty_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Carrier_Air_Wing_Air_Wings_of_Liberty_OC_ReMix.mp3');
 CREATE TABLE remix_artist (
     remix_id integer not null,
     artist_id integer not null,
@@ -14552,6 +14559,18 @@ INSERT INTO "remix_artist" VALUES(5092,18382,1);
 INSERT INTO "remix_artist" VALUES(5093,5473,1);
 INSERT INTO "remix_artist" VALUES(5094,4695,1);
 INSERT INTO "remix_artist" VALUES(5095,5748,1);
+INSERT INTO "remix_artist" VALUES(5096,14461,1);
+INSERT INTO "remix_artist" VALUES(5096,15468,1);
+INSERT INTO "remix_artist" VALUES(5096,5473,1);
+INSERT INTO "remix_artist" VALUES(5096,4685,1);
+INSERT INTO "remix_artist" VALUES(5096,17241,1);
+INSERT INTO "remix_artist" VALUES(5097,10690,1);
+INSERT INTO "remix_artist" VALUES(5097,16615,1);
+INSERT INTO "remix_artist" VALUES(5097,19091,1);
+INSERT INTO "remix_artist" VALUES(5097,18601,1);
+INSERT INTO "remix_artist" VALUES(5097,13667,1);
+INSERT INTO "remix_artist" VALUES(5097,11939,1);
+INSERT INTO "remix_artist" VALUES(5098,13500,1);
 CREATE TABLE remix_tag (
     remix_id integer not null,
     tag_id text not null,
@@ -47819,6 +47838,16 @@ INSERT INTO "remix_tag" VALUES(5093,'timesig-4-4',1);
 INSERT INTO "remix_tag" VALUES(5094,'timesig-4-4',1);
 INSERT INTO "remix_tag" VALUES(5095,'vocals-voice-acting',1);
 INSERT INTO "remix_tag" VALUES(5095,'timesig-4-4',1);
+INSERT INTO "remix_tag" VALUES(5096,'vocals-female',1);
+INSERT INTO "remix_tag" VALUES(5096,'vocals-male',1);
+INSERT INTO "remix_tag" VALUES(5096,'collab',1);
+INSERT INTO "remix_tag" VALUES(5096,'compo-dod',1);
+INSERT INTO "remix_tag" VALUES(5096,'lang-english',1);
+INSERT INTO "remix_tag" VALUES(5096,'lyrics-original',1);
+INSERT INTO "remix_tag" VALUES(5096,'timesig-4-4',1);
+INSERT INTO "remix_tag" VALUES(5097,'collab',1);
+INSERT INTO "remix_tag" VALUES(5097,'compo-dod',1);
+INSERT INTO "remix_tag" VALUES(5098,'compo-dod',1);
 CREATE TABLE tag (
     id text primary key,
     path text not null,
