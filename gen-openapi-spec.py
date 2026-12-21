@@ -83,13 +83,13 @@ remix_json_properties = {
     },
     "download_url": {
         "type": "string",
-        "example": "https://ocrmirror.org/files/music/remixes/Shinobi_Shin_Shuriken_Jam_OC_ReMix.mp3",
+        "example": "https://ocremix.org/files/music/remixes/Shinobi_Shin_Shuriken_Jam_OC_ReMix.mp3",
     },
     "download_urls": {
         "type": "array",
         "items": {
             "type": "string",
-            "example": "https://ocrmirror.org/files/music/remixes/Shinobi_Shin_Shuriken_Jam_OC_ReMix.mp3",
+            "example": "https://ocremix.org/files/music/remixes/Shinobi_Shin_Shuriken_Jam_OC_ReMix.mp3",
         },
     },
     "has_lyrics": {"type": "boolean", "example": False},

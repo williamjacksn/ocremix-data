@@ -7,6 +7,7 @@ import pathlib
 import sqlite3
 import textwrap
 import urllib.error
+import urllib.parse
 import urllib.request
 
 import htpy
@@ -409,17 +410,31 @@ def parse_remix_artists(html: lxml.html.HtmlElement) -> list[dict]:
     return result
 
 
+def _download_links(html: lxml.html.HtmlElement) -> list[str]:
+    links = set()
+    for href in html.xpath('//div[@id="modalDownload"]//a/@href'):
+        url = urllib.parse.urlsplit(href)
+        if (
+            url.scheme in {"http", "https"}
+            and url.hostname
+            and url.path.lower().endswith(".mp3")
+        ):
+            links.add(href)
+    if not links:
+        raise ValueError("No MP3 links found in the download dialog")
+    return sorted(links)
+
+
 def parse_download_url(html: lxml.html.HtmlElement) -> str:
-    return html.xpath(
-        '//div[@id="modalDownload"]//a[contains(@href, "ocrmirror.org")]/@href'
-    )[0]
+    links = _download_links(html)
+    for link in links:
+        if urllib.parse.urlsplit(link).hostname in {"ocremix.org", "ocrmirror.org"}:
+            return link
+    return links[0]
 
 
 def parse_download_urls(html: lxml.html.HtmlElement) -> str:
-    return ",".join(
-        html.xpath(f'//div[@id="modalDownload"]//a[contains(@href, "{host}")]/@href')[0]
-        for host in ("iterations.org", "ocr.blueblue.fr", "ocrmirror.org")
-    )
+    return ",".join(_download_links(html))
 
 
 def parse_remix_primary_game(html: lxml.html.HtmlElement) -> dict:
