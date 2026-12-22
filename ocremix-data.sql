@@ -1651,6 +1651,7 @@ INSERT INTO "artist" VALUES(19091,'Juxtra','https://ocremix.org/artist/19091/jux
 INSERT INTO "artist" VALUES(19094,'Cameron Seitzman','https://ocremix.org/artist/19094/cameron-seitzman');
 INSERT INTO "artist" VALUES(19095,'PerksJFP','https://ocremix.org/artist/19095/perksjfp');
 INSERT INTO "artist" VALUES(19097,'Rom Tom','https://ocremix.org/artist/19097/rom-tom');
+INSERT INTO "artist" VALUES(19103,'Cavollini','https://ocremix.org/artist/19103/cavollini');
 INSERT INTO "artist" VALUES(19105,'The 3 Spooky 5 U Crew','https://ocremix.org/artist/19105/the-3-spooky-5-u-crew');
 CREATE TABLE game (
     id integer primary key,
@@ -2493,6 +2494,7 @@ INSERT INTO "game" VALUES(4183,'Vampire Killer','https://ocremix.org/game/4183/v
 INSERT INTO "game" VALUES(4221,'Ys III: Wanderers from Ys','https://ocremix.org/game/4221/ys-iii-wanderers-from-ys-msx');
 INSERT INTO "game" VALUES(4248,'Lunar Pool','https://ocremix.org/game/4248/lunar-pool-nes');
 INSERT INTO "game" VALUES(4289,'Mother','https://ocremix.org/game/4289/mother-nes');
+INSERT INTO "game" VALUES(4309,'Ninja Gaiden III: The Ancient Ship of Doom','https://ocremix.org/game/4309/ninja-gaiden-iii-the-ancient-ship-of-doom-nes');
 INSERT INTO "game" VALUES(4368,'Rad Racer','https://ocremix.org/game/4368/rad-racer-nes');
 INSERT INTO "game" VALUES(4395,'Rollerball','https://ocremix.org/game/4395/rollerball-nes');
 INSERT INTO "game" VALUES(4427,'Sky Shark','https://ocremix.org/game/4427/sky-shark-nes');
@@ -7742,6 +7744,9 @@ INSERT INTO "remix" VALUES(5095,'Close Encounters of the Royal Kind','The Legend
 INSERT INTO "remix" VALUES(5096,'Right on the Edge','Greatest Driver','2026-12-12T13:11:09.404007+00:00','https://www.youtube.com/watch?v=NjD3fxIycWM',46903,'https://ocrmirror.org/files/music/remixes/Greatest_Driver_Right_on_the_Edge_OC_ReMix.mp3',1,'https://iterations.org/files/music/remixes/Greatest_Driver_Right_on_the_Edge_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Greatest_Driver_Right_on_the_Edge_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Greatest_Driver_Right_on_the_Edge_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5097,'Innerbloom','Metroid Prime 4: Beyond','2026-12-12T13:11:09.910548+00:00','https://www.youtube.com/watch?v=U9djV6d2v8c',95942,'https://ocrmirror.org/files/music/remixes/Metroid_Prime_4_Innerbloom_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Metroid_Prime_4_Innerbloom_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Metroid_Prime_4_Innerbloom_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Metroid_Prime_4_Innerbloom_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5098,'Air Wings of Liberty','Carrier Air Wing','2026-12-12T13:11:10.381185+00:00','https://www.youtube.com/watch?v=EbqF4crvc70',27789,'https://ocrmirror.org/files/music/remixes/Carrier_Air_Wing_Air_Wings_of_Liberty_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Carrier_Air_Wing_Air_Wings_of_Liberty_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Carrier_Air_Wing_Air_Wings_of_Liberty_OC_ReMix.mp3,https://ocrmirror.org/files/music/remixes/Carrier_Air_Wing_Air_Wings_of_Liberty_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5099,'Shuraba','Ninja Gaiden III: The Ancient Ship of Doom','2026-12-22T05:00:32.236904+00:00','https://www.youtube.com/watch?v=udvlA9eXhOI',4309,'https://ocremix.org/files/music/remixes/Ninja_Gaiden_3_Shuraba_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Ninja_Gaiden_3_Shuraba_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Ninja_Gaiden_3_Shuraba_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Ninja_Gaiden_3_Shuraba_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5100,'Prélude au soir d''un renardeau','Tunic','2026-12-22T05:00:32.544129+00:00','https://www.youtube.com/watch?v=NJ0XSSh2gTY',95821,'https://ocremix.org/files/music/remixes/Tunic_Prelude_au_soir_d''un_renardeau_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Tunic_Prelude_au_soir_d''un_renardeau_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Tunic_Prelude_au_soir_d''un_renardeau_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Tunic_Prelude_au_soir_d''un_renardeau_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5101,'Timnado','Solstice: The Quest for the Staff of Demnos','2026-12-22T05:00:32.891724+00:00','https://www.youtube.com/watch?v=uBpwxmGgBWY',452,'https://ocremix.org/files/music/remixes/Solstice_Timnado_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Solstice_Timnado_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Solstice_Timnado_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Solstice_Timnado_OC_ReMix.mp3');
 CREATE TABLE remix_artist (
     remix_id integer not null,
     artist_id integer not null,
@@ -14571,6 +14576,9 @@ INSERT INTO "remix_artist" VALUES(5097,18601,1);
 INSERT INTO "remix_artist" VALUES(5097,13667,1);
 INSERT INTO "remix_artist" VALUES(5097,11939,1);
 INSERT INTO "remix_artist" VALUES(5098,13500,1);
+INSERT INTO "remix_artist" VALUES(5099,19103,1);
+INSERT INTO "remix_artist" VALUES(5100,14126,1);
+INSERT INTO "remix_artist" VALUES(5101,4754,1);
 CREATE TABLE remix_tag (
     remix_id integer not null,
     tag_id text not null,
@@ -47866,6 +47874,9 @@ INSERT INTO "remix_tag" VALUES(5090,'trumpet',1);
 INSERT INTO "remix_tag" VALUES(5090,'violin',1);
 INSERT INTO "remix_tag" VALUES(5090,'jazzy',1);
 INSERT INTO "remix_tag" VALUES(5090,'live-instruments',1);
+INSERT INTO "remix_tag" VALUES(5099,'cinematic',1);
+INSERT INTO "remix_tag" VALUES(5100,'piano',1);
+INSERT INTO "remix_tag" VALUES(5101,'compo-dod',1);
 CREATE TABLE tag (
     id text primary key,
     path text not null,
