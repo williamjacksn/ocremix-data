@@ -7747,6 +7747,7 @@ INSERT INTO "remix" VALUES(5098,'Air Wings of Liberty','Carrier Air Wing','2026-
 INSERT INTO "remix" VALUES(5099,'Shuraba','Ninja Gaiden III: The Ancient Ship of Doom','2026-12-22T05:00:32.236904+00:00','https://www.youtube.com/watch?v=udvlA9eXhOI',4309,'https://ocremix.org/files/music/remixes/Ninja_Gaiden_3_Shuraba_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Ninja_Gaiden_3_Shuraba_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Ninja_Gaiden_3_Shuraba_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Ninja_Gaiden_3_Shuraba_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5100,'Prélude au soir d''un renardeau','Tunic','2026-12-22T05:00:32.544129+00:00','https://www.youtube.com/watch?v=NJ0XSSh2gTY',95821,'https://ocremix.org/files/music/remixes/Tunic_Prelude_au_soir_d''un_renardeau_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Tunic_Prelude_au_soir_d''un_renardeau_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Tunic_Prelude_au_soir_d''un_renardeau_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Tunic_Prelude_au_soir_d''un_renardeau_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5101,'Timnado','Solstice: The Quest for the Staff of Demnos','2026-12-22T05:00:32.891724+00:00','https://www.youtube.com/watch?v=uBpwxmGgBWY',452,'https://ocremix.org/files/music/remixes/Solstice_Timnado_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Solstice_Timnado_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Solstice_Timnado_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Solstice_Timnado_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5102,'Danza del Sol','Solstice: The Quest for the Staff of Demnos','2026-12-23T04:16:55.319415+00:00','https://www.youtube.com/watch?v=3yiJn3VFtxU',452,'https://ocremix.org/files/music/remixes/Solstice_Danza_del_Sol_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Solstice_Danza_del_Sol_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Solstice_Danza_del_Sol_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Solstice_Danza_del_Sol_OC_ReMix.mp3');
 CREATE TABLE remix_artist (
     remix_id integer not null,
     artist_id integer not null,
@@ -14579,6 +14580,8 @@ INSERT INTO "remix_artist" VALUES(5098,13500,1);
 INSERT INTO "remix_artist" VALUES(5099,19103,1);
 INSERT INTO "remix_artist" VALUES(5100,14126,1);
 INSERT INTO "remix_artist" VALUES(5101,4754,1);
+INSERT INTO "remix_artist" VALUES(5102,18653,1);
+INSERT INTO "remix_artist" VALUES(5102,18654,1);
 CREATE TABLE remix_tag (
     remix_id integer not null,
     tag_id text not null,
@@ -47877,6 +47880,11 @@ INSERT INTO "remix_tag" VALUES(5090,'live-instruments',1);
 INSERT INTO "remix_tag" VALUES(5099,'cinematic',1);
 INSERT INTO "remix_tag" VALUES(5100,'piano',1);
 INSERT INTO "remix_tag" VALUES(5101,'compo-dod',1);
+INSERT INTO "remix_tag" VALUES(5102,'acoustic',1);
+INSERT INTO "remix_tag" VALUES(5102,'acoustic-guitar',1);
+INSERT INTO "remix_tag" VALUES(5102,'collab',1);
+INSERT INTO "remix_tag" VALUES(5102,'compo-dod',1);
+INSERT INTO "remix_tag" VALUES(5102,'live-instruments',1);
 CREATE TABLE tag (
     id text primary key,
     path text not null,
