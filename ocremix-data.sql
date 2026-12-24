@@ -1645,6 +1645,7 @@ INSERT INTO "artist" VALUES(19049,'Bryan Alvarez','https://ocremix.org/artist/19
 INSERT INTO "artist" VALUES(19050,'Sybil Grace','https://ocremix.org/artist/19050/sybil-grace');
 INSERT INTO "artist" VALUES(19051,'Riley Zielinski','https://ocremix.org/artist/19051/riley-zielinski');
 INSERT INTO "artist" VALUES(19056,'Eltwish','https://ocremix.org/artist/19056/eltwish');
+INSERT INTO "artist" VALUES(19065,'Noisebringer','https://ocremix.org/artist/19065/noisebringer');
 INSERT INTO "artist" VALUES(19072,'Katy Scary','https://ocremix.org/artist/19072/katy-scary');
 INSERT INTO "artist" VALUES(19084,'NarnianWarrior','https://ocremix.org/artist/19084/narnianwarrior');
 INSERT INTO "artist" VALUES(19091,'Juxtra','https://ocremix.org/artist/19091/juxtra');
@@ -7748,6 +7749,8 @@ INSERT INTO "remix" VALUES(5099,'Shuraba','Ninja Gaiden III: The Ancient Ship of
 INSERT INTO "remix" VALUES(5100,'Prélude au soir d''un renardeau','Tunic','2026-12-22T05:00:32.544129+00:00','https://www.youtube.com/watch?v=NJ0XSSh2gTY',95821,'https://ocremix.org/files/music/remixes/Tunic_Prelude_au_soir_d''un_renardeau_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Tunic_Prelude_au_soir_d''un_renardeau_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Tunic_Prelude_au_soir_d''un_renardeau_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Tunic_Prelude_au_soir_d''un_renardeau_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5101,'Timnado','Solstice: The Quest for the Staff of Demnos','2026-12-22T05:00:32.891724+00:00','https://www.youtube.com/watch?v=uBpwxmGgBWY',452,'https://ocremix.org/files/music/remixes/Solstice_Timnado_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Solstice_Timnado_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Solstice_Timnado_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Solstice_Timnado_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5102,'Danza del Sol','Solstice: The Quest for the Staff of Demnos','2026-12-23T04:16:55.319415+00:00','https://www.youtube.com/watch?v=3yiJn3VFtxU',452,'https://ocremix.org/files/music/remixes/Solstice_Danza_del_Sol_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Solstice_Danza_del_Sol_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Solstice_Danza_del_Sol_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Solstice_Danza_del_Sol_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5103,'Cybernetic Tears','The Legend of Zelda: Twilight Princess','2026-12-24T04:24:00.610043+00:00','https://www.youtube.com/watch?v=Dfc7mjj8aNg',505,'https://ocremix.org/files/music/remixes/Legend_of_Zelda_Twilight_Princess_Cybernetic_Tears_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Legend_of_Zelda_Twilight_Princess_Cybernetic_Tears_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Legend_of_Zelda_Twilight_Princess_Cybernetic_Tears_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Legend_of_Zelda_Twilight_Princess_Cybernetic_Tears_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5104,'Winter Snow, Christmas Glow','Kirby''s Epic Yarn','2026-12-24T04:24:00.944326+00:00','https://www.youtube.com/watch?v=qub1D3tFcW4',94413,'https://ocremix.org/files/music/remixes/Kirby''s_Epic_Yarn_Winter_Snow_Christmas_Glow_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Kirby''s_Epic_Yarn_Winter_Snow_Christmas_Glow_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Kirby''s_Epic_Yarn_Winter_Snow_Christmas_Glow_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Kirby''s_Epic_Yarn_Winter_Snow_Christmas_Glow_OC_ReMix.mp3');
 CREATE TABLE remix_artist (
     remix_id integer not null,
     artist_id integer not null,
@@ -14582,6 +14585,8 @@ INSERT INTO "remix_artist" VALUES(5100,14126,1);
 INSERT INTO "remix_artist" VALUES(5101,4754,1);
 INSERT INTO "remix_artist" VALUES(5102,18653,1);
 INSERT INTO "remix_artist" VALUES(5102,18654,1);
+INSERT INTO "remix_artist" VALUES(5103,19065,1);
+INSERT INTO "remix_artist" VALUES(5104,12541,1);
 CREATE TABLE remix_tag (
     remix_id integer not null,
     tag_id text not null,
@@ -47797,6 +47802,11 @@ INSERT INTO "remix_tag" VALUES(5102,'acoustic-guitar',1);
 INSERT INTO "remix_tag" VALUES(5102,'collab',1);
 INSERT INTO "remix_tag" VALUES(5102,'compo-dod',1);
 INSERT INTO "remix_tag" VALUES(5102,'live-instruments',1);
+INSERT INTO "remix_tag" VALUES(5103,'resubmission',1);
+INSERT INTO "remix_tag" VALUES(5103,'timesig-3-4',1);
+INSERT INTO "remix_tag" VALUES(5103,'timesig-4-4',1);
+INSERT INTO "remix_tag" VALUES(5103,'timesig-variable',1);
+INSERT INTO "remix_tag" VALUES(5104,'winter-holiday',1);
 CREATE TABLE tag (
     id text primary key,
     path text not null,
