@@ -7751,6 +7751,9 @@ INSERT INTO "remix" VALUES(5101,'Timnado','Solstice: The Quest for the Staff of 
 INSERT INTO "remix" VALUES(5102,'Danza del Sol','Solstice: The Quest for the Staff of Demnos','2026-12-23T04:16:55.319415+00:00','https://www.youtube.com/watch?v=3yiJn3VFtxU',452,'https://ocremix.org/files/music/remixes/Solstice_Danza_del_Sol_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Solstice_Danza_del_Sol_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Solstice_Danza_del_Sol_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Solstice_Danza_del_Sol_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5103,'Cybernetic Tears','The Legend of Zelda: Twilight Princess','2026-12-24T04:24:00.610043+00:00','https://www.youtube.com/watch?v=Dfc7mjj8aNg',505,'https://ocremix.org/files/music/remixes/Legend_of_Zelda_Twilight_Princess_Cybernetic_Tears_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Legend_of_Zelda_Twilight_Princess_Cybernetic_Tears_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Legend_of_Zelda_Twilight_Princess_Cybernetic_Tears_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Legend_of_Zelda_Twilight_Princess_Cybernetic_Tears_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5104,'Winter Snow, Christmas Glow','Kirby''s Epic Yarn','2026-12-24T04:24:00.944326+00:00','https://www.youtube.com/watch?v=qub1D3tFcW4',94413,'https://ocremix.org/files/music/remixes/Kirby''s_Epic_Yarn_Winter_Snow_Christmas_Glow_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Kirby''s_Epic_Yarn_Winter_Snow_Christmas_Glow_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Kirby''s_Epic_Yarn_Winter_Snow_Christmas_Glow_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Kirby''s_Epic_Yarn_Winter_Snow_Christmas_Glow_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5105,'Ice Cave Chant Returns','Donkey Kong Country','2026-12-26T04:00:34.578839+00:00','https://www.youtube.com/watch?v=xqlY1BUxO30',47,'https://ocremix.org/files/music/remixes/Donkey_Kong_Country_Ice_Cave_Chant_Returns_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Donkey_Kong_Country_Ice_Cave_Chant_Returns_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Donkey_Kong_Country_Ice_Cave_Chant_Returns_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Donkey_Kong_Country_Ice_Cave_Chant_Returns_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5106,'Railroad Boy','Banjo-Kazooie','2026-12-26T04:00:34.923976+00:00','https://www.youtube.com/watch?v=7WxHNzY0yTk',36,'https://ocremix.org/files/music/remixes/Banjo-Kazooie_Railroad_Boy_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Banjo-Kazooie_Railroad_Boy_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Banjo-Kazooie_Railroad_Boy_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Banjo-Kazooie_Railroad_Boy_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5107,'Red and Green','Super Metroid','2026-12-26T04:00:35.312052+00:00','https://www.youtube.com/watch?v=LIXNudqi6A0',74,'https://ocremix.org/files/music/remixes/Super_Metroid_Red_and_Green_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Super_Metroid_Red_and_Green_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Super_Metroid_Red_and_Green_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Super_Metroid_Red_and_Green_OC_ReMix.mp3');
 CREATE TABLE remix_artist (
     remix_id integer not null,
     artist_id integer not null,
@@ -14587,6 +14590,9 @@ INSERT INTO "remix_artist" VALUES(5102,18653,1);
 INSERT INTO "remix_artist" VALUES(5102,18654,1);
 INSERT INTO "remix_artist" VALUES(5103,19065,1);
 INSERT INTO "remix_artist" VALUES(5104,12541,1);
+INSERT INTO "remix_artist" VALUES(5105,5748,1);
+INSERT INTO "remix_artist" VALUES(5106,17158,1);
+INSERT INTO "remix_artist" VALUES(5107,12541,1);
 CREATE TABLE remix_tag (
     remix_id integer not null,
     tag_id text not null,
@@ -47807,6 +47813,9 @@ INSERT INTO "remix_tag" VALUES(5103,'timesig-3-4',1);
 INSERT INTO "remix_tag" VALUES(5103,'timesig-4-4',1);
 INSERT INTO "remix_tag" VALUES(5103,'timesig-variable',1);
 INSERT INTO "remix_tag" VALUES(5104,'winter-holiday',1);
+INSERT INTO "remix_tag" VALUES(5105,'timesig-4-4',1);
+INSERT INTO "remix_tag" VALUES(5106,'piano',1);
+INSERT INTO "remix_tag" VALUES(5107,'winter-holiday',1);
 CREATE TABLE tag (
     id text primary key,
     path text not null,
