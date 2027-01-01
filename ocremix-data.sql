@@ -1250,6 +1250,7 @@ INSERT INTO "artist" VALUES(17036,'Younes Elbayad','https://ocremix.org/artist/1
 INSERT INTO "artist" VALUES(17037,'Alex Hill','https://ocremix.org/artist/17037/alex-hill');
 INSERT INTO "artist" VALUES(17038,'dannymusic','https://ocremix.org/artist/17038/dannymusic');
 INSERT INTO "artist" VALUES(17039,'Gabriel Tripp','https://ocremix.org/artist/17039/gabriel-tripp');
+INSERT INTO "artist" VALUES(17040,'Kejero','https://ocremix.org/artist/17040/kejero');
 INSERT INTO "artist" VALUES(17042,'Retro Brothers','https://ocremix.org/artist/17042/retro-brothers');
 INSERT INTO "artist" VALUES(17048,'One Man Dan Band','https://ocremix.org/artist/17048/one-man-dan-band');
 INSERT INTO "artist" VALUES(17049,'Forest Elves','https://ocremix.org/artist/17049/forest-elves');
@@ -2635,6 +2636,7 @@ INSERT INTO "game" VALUES(42288,'Legend of Mana','https://ocremix.org/game/42288
 INSERT INTO "game" VALUES(42328,'Lunar 2: Eternal Blue Complete','https://ocremix.org/game/42328/lunar-2-eternal-blue-complete-ps1');
 INSERT INTO "game" VALUES(42860,'R4: Ridge Racer Type 4','https://ocremix.org/game/42860/r4-ridge-racer-type-4-ps1');
 INSERT INTO "game" VALUES(43180,'Spyro the Dragon','https://ocremix.org/game/43180/spyro-the-dragon-ps1');
+INSERT INTO "game" VALUES(43383,'Tomb Raider II','https://ocremix.org/game/43383/tomb-raider-ii-ps1');
 INSERT INTO "game" VALUES(43637,'Yu-Gi-Oh!: Forbidden Memories','https://ocremix.org/game/43637/yu-gi-oh-forbidden-memories-ps1');
 INSERT INTO "game" VALUES(44138,'Uncharted: Drake''s Fortune','https://ocremix.org/game/44138/uncharted-drakes-fortune-ps3');
 INSERT INTO "game" VALUES(45416,'Super Paper Mario','https://ocremix.org/game/45416/super-paper-mario-wii');
@@ -7754,6 +7756,8 @@ INSERT INTO "remix" VALUES(5104,'Winter Snow, Christmas Glow','Kirby''s Epic Yar
 INSERT INTO "remix" VALUES(5105,'Ice Cave Chant Returns','Donkey Kong Country','2026-12-26T04:00:34.578839+00:00','https://www.youtube.com/watch?v=xqlY1BUxO30',47,'https://ocremix.org/files/music/remixes/Donkey_Kong_Country_Ice_Cave_Chant_Returns_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Donkey_Kong_Country_Ice_Cave_Chant_Returns_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Donkey_Kong_Country_Ice_Cave_Chant_Returns_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Donkey_Kong_Country_Ice_Cave_Chant_Returns_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5106,'Railroad Boy','Banjo-Kazooie','2026-12-26T04:00:34.923976+00:00','https://www.youtube.com/watch?v=7WxHNzY0yTk',36,'https://ocremix.org/files/music/remixes/Banjo-Kazooie_Railroad_Boy_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Banjo-Kazooie_Railroad_Boy_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Banjo-Kazooie_Railroad_Boy_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Banjo-Kazooie_Railroad_Boy_OC_ReMix.mp3');
 INSERT INTO "remix" VALUES(5107,'Red and Green','Super Metroid','2026-12-26T04:00:35.312052+00:00','https://www.youtube.com/watch?v=LIXNudqi6A0',74,'https://ocremix.org/files/music/remixes/Super_Metroid_Red_and_Green_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Super_Metroid_Red_and_Green_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Super_Metroid_Red_and_Green_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Super_Metroid_Red_and_Green_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5108,'Dynamic Suite: Part 1 - The Sanctum of the Ancients','Tomb Raider II','2027-01-01T04:51:14.178973+00:00','https://www.youtube.com/watch?v=9wszsB6N8cU',43383,'https://ocremix.org/files/music/remixes/Tomb_Raider_2_Dynamic_Suite_Part_1_The_Sanctum_of_the_Ancients_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Tomb_Raider_2_Dynamic_Suite_Part_1_The_Sanctum_of_the_Ancients_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Tomb_Raider_2_Dynamic_Suite_Part_1_The_Sanctum_of_the_Ancients_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Tomb_Raider_2_Dynamic_Suite_Part_1_The_Sanctum_of_the_Ancients_OC_ReMix.mp3');
+INSERT INTO "remix" VALUES(5109,'Dynamic Suite: Part 2 - That Kind of Attention','Tomb Raider II','2027-01-01T04:51:14.696766+00:00','https://www.youtube.com/watch?v=c42fvfTZCJA',43383,'https://ocremix.org/files/music/remixes/Tomb_Raider_2_Dynamic_Suite_Part_2_That_Kind_of_Attention_OC_ReMix.mp3',0,'https://iterations.org/files/music/remixes/Tomb_Raider_2_Dynamic_Suite_Part_2_That_Kind_of_Attention_OC_ReMix.mp3,https://ocr.blueblue.fr/files/music/remixes/Tomb_Raider_2_Dynamic_Suite_Part_2_That_Kind_of_Attention_OC_ReMix.mp3,https://ocremix.org/files/music/remixes/Tomb_Raider_2_Dynamic_Suite_Part_2_That_Kind_of_Attention_OC_ReMix.mp3');
 CREATE TABLE remix_artist (
     remix_id integer not null,
     artist_id integer not null,
@@ -14593,6 +14597,8 @@ INSERT INTO "remix_artist" VALUES(5104,12541,1);
 INSERT INTO "remix_artist" VALUES(5105,5748,1);
 INSERT INTO "remix_artist" VALUES(5106,17158,1);
 INSERT INTO "remix_artist" VALUES(5107,12541,1);
+INSERT INTO "remix_artist" VALUES(5108,17040,1);
+INSERT INTO "remix_artist" VALUES(5109,17040,1);
 CREATE TABLE remix_tag (
     remix_id integer not null,
     tag_id text not null,
@@ -47885,6 +47891,10 @@ INSERT INTO "remix_tag" VALUES(4101,'duration-short',1);
 INSERT INTO "remix_tag" VALUES(4147,'duration-short',1);
 INSERT INTO "remix_tag" VALUES(4120,'duration-short',1);
 INSERT INTO "remix_tag" VALUES(4161,'duration-short',1);
+INSERT INTO "remix_tag" VALUES(5108,'duration-long',1);
+INSERT INTO "remix_tag" VALUES(5108,'medley',1);
+INSERT INTO "remix_tag" VALUES(5109,'duration-long',1);
+INSERT INTO "remix_tag" VALUES(5109,'medley',1);
 CREATE TABLE tag (
     id text primary key,
     path text not null,
